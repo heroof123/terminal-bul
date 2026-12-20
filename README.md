@@ -11,7 +11,7 @@ Terminal Bul, **Android 8.0 ve üzeri** telefonları ve el terminallerini aynı 
 | **Android telefon veya el terminali** · Android 8.0+ | [📱 Android APK’yı indir](https://github.com/heroof123/terminal-bul/releases/download/v0.7/TerminalBul-0.7-pilot-debug.apk) |
 | **Yönetici bilgisayarı** · Windows 10/11 | [🖥️ Windows panelini indir](https://github.com/heroof123/terminal-bul/releases/download/v0.7/TerminalBul-Windows-0.7.exe) |
 
-[Sürüm notlarını aç](https://github.com/heroof123/terminal-bul/releases/tag/v0.7) · [Terminal kamerasıyla QR kodunu okut](https://terminal-bul-06-indir.heroof123.chatgpt.site/#android-qr)
+[Sürüm notlarını aç](https://github.com/heroof123/terminal-bul/releases/tag/v0.7)
 
 ## Windows panelinden neler yapabilirsin?
 
@@ -71,7 +71,3 @@ Windows 10/11'de kullanılan .NET Framework C# derleyicisi ile `windows/PanelPro
 
 ## Protokol testi
 JDK ile kökten: `javac -d out app/src/main/java/com/terminalfinder/local/Wire.java tests/WireTest.java` ardından `java -cp out com.terminalfinder.local.WireTest`.
-
-## İndirme sayfası
-
-Yayımdaki Android APK ve Windows EXE için [Terminal Bul indirme sayfasını](https://terminal-bul-06-indir.heroof123.chatgpt.site/) aç. Sayfanın HTML, CSS ve QR görseli `download-site/dist/` altında. Yerel bir kopyada indirme bağlantılarını çalıştırmak için derlediğin paketleri sayfadaki dosya adlarıyla `download-site/dist/downloads/` dizinine yerleştir.
