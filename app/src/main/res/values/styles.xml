@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.TerminalBul" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#126747</item>
+        <item name="android:windowBackground">#F3F7F4</item>
+        <item name="android:statusBarColor">#F3F7F4</item>
+        <item name="android:navigationBarColor">#142D26</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

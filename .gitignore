@@ -1,0 +1,23 @@
+# Build output and local development state
+/.codex-local/
+.gradle/
+/.idea/
+**/build/
+/out/
+/local.properties
+*.iml
+*.apk
+*.aab
+*.exe
+*.keystore
+*.jks
+*.pfx
+*.env
+/.env.*
+/AlarmAuthority.bin
+/AlarmAudit.tsv
+
+# The download site has its own local hosting checkout and deployment assets.
+/download-site/.git/
+/download-site/.openai/
+/download-site/dist/downloads/
