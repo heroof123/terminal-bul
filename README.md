@@ -1,6 +1,26 @@
-# Terminal Bul — v0.7 pilot
+# 📡 Terminal Bul
 
-Point Mobile PM84 / Android 13 için bağımsız, sunucusuz terminal bulma uygulaması. Android Java ile yazıldı, üçüncü taraf çalışma zamanı kütüphanesi yok. İnternet gerekmez. Şirket BT onayıyla yalnızca yetkili cihazlarda kullanılmalıdır.
+**Terminal gözden kaybolduğunda Windows panelinden yerel ağı tara. Cihazı seç, alarmı çaldır ve sesi takip et.**
+
+Terminal Bul, **Android 8.0 ve üzeri** telefonları ve el terminallerini aynı yerel ağda bulur. Windows panelinde cihazların adını, IP adresini, pilini ve son görülme saatini görebilirsin. Point Mobile PM84 de hedeflenen el terminallerinden biri.
+
+## ⬇️ İndir · 0.7 Pilot
+
+| Cihaz | Doğrudan indirme |
+| --- | --- |
+| **Android telefon veya el terminali** · Android 8.0+ | [📱 Android APK’yı indir](https://github.com/heroof123/terminal-bul/releases/download/v0.7/TerminalBul-0.7-pilot-debug.apk) |
+| **Yönetici bilgisayarı** · Windows 10/11 | [🖥️ Windows panelini indir](https://github.com/heroof123/terminal-bul/releases/download/v0.7/TerminalBul-Windows-0.7.exe) |
+
+[Sürüm notlarını aç](https://github.com/heroof123/terminal-bul/releases/tag/v0.7) · [Terminal kamerasıyla QR kodunu okut](https://terminal-bul-06-indir.heroof123.chatgpt.site/#android-qr)
+
+## Windows panelinden neler yapabilirsin?
+
+- **Cihaz bul.** Yerel ağa bağlı terminalleri keşfet, gerekirse IP adresiyle ara.
+- **Alarm çaldır.** Bir terminali seç veya çevrimiçi cihazları topluca çaldır. Cihazın onayını kendi satırında gör.
+- **Süreli yetki ver.** Seçili terminale Windows panelinden alarm gönderme yetkisi ata. Terminal atamayı ağ üzerinden alır.
+- **Depoyu düzenle.** Cihazlara raf veya istasyon adı ekle ve en son ne zaman görüldüklerini takip et.
+
+Cihaz keşfi ve alarm aynı yerel ağda çalışır. Android uygulaması Java ile yazılmıştır ve üçüncü taraf çalışma zamanı kütüphanesi kullanmaz. Şirket BT onayıyla yalnızca yetkili cihazlarda kullanılmalıdır.
 
 ## APK oluşturma (Windows / Android Studio)
 1. Android Studio'da bu klasörü (settings.gradle bulunan kök) Open ile aç.
@@ -46,7 +66,7 @@ Windows 10/11'de kullanılan .NET Framework C# derleyicisi ile `windows/PanelPro
 - HMAC-SHA256 grup trafiğini doğrular. Alarm yetkisi, hedef cihaz kimliği, zaman ve tek kullanımlık istek kimliğini kapsayan RSA imzasıyla ayrıca doğrulanır. Geçerli istek kimliği Android tarafında kısa süre saklanır ve süreç yeniden başlasa da aynı komut tekrar çalıştırılmaz. Ağ trafiği şifrelenmez. Cihaz saatleri yaklaşık aynı olmalı.
 - Foreground service, Wi-Fi/multicast lock, boot receiver, alarm sırasında kısa wake lock. Bu yapı derin uyku modunda ağ erişimini garanti etmez. Pil maliyeti gerçek cihazda ölçülmelidir.
 - Kamera, mikrofon, konum, kullanıcı takibi, dış sunucu, barkod uygulaması entegrasyonu yok. Fiziksel konum göstermez. Cihaz kapalıysa veya Wi-Fi bağlantısı kesildiyse uzaktan alarm çalmaz. Çevrimdışı cihaz listesi yalnızca servis açık kaldığı sürece tutulur; kalıcı geçmiş yok.
-- Android 8.0 ve üzeri kurulumu desteklenir. Uygulama Android 16'yı hedefler. PM84 / Android 13 pilotu için saha doğrulaması gerekir.
+- APK’nın minimum kurulum sürümü Android 8.0 (API 26), hedef sürümü Android 16’dır (API 36). PM84 / Android 13 saha doğrulaması pilot kapsamında takip edilir.
 - Yerel ağ keşfi, alarm ve derin uyku davranışı için yukarıdaki pilot doğrulamasını uygulayın.
 
 ## Protokol testi
